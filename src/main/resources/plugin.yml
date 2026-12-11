@@ -1,0 +1,19 @@
+name: UnitPvP
+version: 1.0
+main: com.unitpvp.UnitPvP
+api-version: '26.1'
+commands:
+  spawn:
+    description: رجوع للسباون
+  ffa:
+    description: دخول FFA
+  duel:
+    description: تحدي لاعب
+  duelaccept:
+    description: قبول التحدي
+  setpoint:
+    description: حفظ نقطة
+    permission: unitpvp.admin
+permissions:
+  unitpvp.admin:
+    default: op
